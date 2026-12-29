@@ -37,6 +37,6 @@ This writes to `new_results/` and prints the same summary. Single cells:
 - `protocols/`: the protocol of each experiment, with later additions marked as such
 - `results/`: one JSON file per cell, with the proposal count of every seed
 
-The benchmark-network tables in the paper are not covered by this package.
+
 
 
