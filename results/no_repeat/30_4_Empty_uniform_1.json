@@ -1,0 +1,1 @@
+{"p": 30, "inst": 4, "start": "Empty", "pol": "uniform", "mask": true, "edges0": 0, "sec": 2.4, "runs": [{"n": 4422, "hit": true, "imp": 0.0203527815468114}, {"n": 3136, "hit": true, "imp": 0.026785714285714284}, {"n": 4252, "hit": true, "imp": 0.020931326434619004}]}

@@ -1,0 +1,1 @@
+{"p": 20, "inst": 15, "start": "GraN-DAG", "pol": "untrained", "mask": true, "edges0": 1, "sec": 1.3, "runs": [{"n": 1939, "hit": true, "imp": 0.010314595152140279}, {"n": 2017, "hit": true, "imp": 0.010907288051561725}, {"n": 1623, "hit": true, "imp": 0.012322858903265557}]}
