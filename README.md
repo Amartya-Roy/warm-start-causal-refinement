@@ -1,8 +1,5 @@
 # Causal structure refinement with warm-start reinforcement learning
 
-Code and stored runs for the synthetic search experiments in the paper: exact depth on five variables,
-larger graphs, and the no-repeat rule.
-
 ## Setup
 
 Python 3.10.
