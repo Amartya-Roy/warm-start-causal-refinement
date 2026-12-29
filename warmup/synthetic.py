@@ -1,4 +1,4 @@
-"""Clearly separated real generated synthetic SEM experiments (not benchmark reruns)."""
+"""Clearly separated real generated synthetic SEM experiments."""
 from __future__ import annotations
 import numpy as np
 import networkx as nx
