@@ -38,3 +38,7 @@ This writes to `new_results/` and prints the same summary. Single cells:
 - `results/`: one JSON file per cell, with the proposal count of every seed
 
 The benchmark-network tables in the paper are not covered by this package.
+
+## Contributors
+
+The code was written with Claude Code (Claude, by Anthropic).
