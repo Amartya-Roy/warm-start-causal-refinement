@@ -39,7 +39,7 @@ This writes to `new_results/` and prints the same summary. Single cells:
 - Ours: `WS-GD` (GraN-DAG start) and `WS-GES` (GES start), with 100,000 proposals per run. Each seed draws an 80/20 split; the
   initializer and the search use the 80% part, and the 20% part selects the returned graph.
 - Baselines: NOTEARS, GOLEM, RL-BIC, ICA-LiNGAM, DirectLiNGAM, PC, CORL, GraN-DAG, GES, GES with Copula-BIC (`GES+C`), and
-  hill climbing from it (`WS+HC`). They use `gcastle` 1.0.4 with the settings listed in the paper. KCRL needs TensorFlow 1.13 and runs from
+  hill climbing in Copula-BIC from GES (`WS+HC`). They use `gcastle` 1.0.4 with the settings listed in the paper. KCRL needs TensorFlow 1.13 and runs from
   its authors' repository (https://github.com/UzmaHasan/KCRL).
 - Every method gets the same data, metrics and time limit (`--timeout`, 12 hours per run by default). `NC` marks a run that did not finish.
 - RL-BIC, CORL, GOLEM and the two largest networks are slow on a CPU.

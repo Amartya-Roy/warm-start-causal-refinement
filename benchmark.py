@@ -265,7 +265,7 @@ def run_cell(a):
         info = dict(initial=metrics(g0, truth), train_winner=metrics(best_train, truth), archive=size,
                     budget=a.budget, no_repeat=a.no_repeat)
     elif method == "WS+HC":
-        out = hill_climb(x, to_dag(baseline("GES+C", x, seed, a.device)))
+        out = hill_climb(x, to_dag(baseline("GES", x, seed, a.device)))
     else:
         out = baseline(method, x, seed, a.device)
     write(a, ds, method, seed, dict(status="ok", **metrics(out, truth), **info, seconds=round(time.time() - t, 1)))
